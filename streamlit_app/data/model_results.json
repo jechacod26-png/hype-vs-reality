@@ -2,45 +2,45 @@
   "model_name": "Logistic Regression",
   "cv_results": {
     "Logistic Regression": {
-      "auc_mean": 0.8112,
-      "auc_std": 0.0706,
+      "auc_mean": 0.8105,
+      "auc_std": 0.0721,
       "f1_mean": 0.601,
       "acc_mean": 0.7421
     },
     "Random Forest": {
-      "auc_mean": 0.7547,
-      "auc_std": 0.0734,
-      "f1_mean": 0.499,
-      "acc_mean": 0.6895
+      "auc_mean": 0.7576,
+      "auc_std": 0.0784,
+      "f1_mean": 0.4989,
+      "acc_mean": 0.7
     },
     "Gradient Boosting": {
-      "auc_mean": 0.742,
-      "auc_std": 0.0608,
-      "f1_mean": 0.3853,
-      "acc_mean": 0.7316
+      "auc_mean": 0.733,
+      "auc_std": 0.0602,
+      "f1_mean": 0.3391,
+      "acc_mean": 0.6947
     }
   },
   "feature_importance": {
-    "price_usd": 0.1476,
-    "marketing_days": 0.1203,
-    "hype_vs_genre_avg": 0.1103,
-    "genre_avg_delta": 0.0702,
-    "google_trends_peak": 0.0622,
-    "reddit_sentiment_pre": 0.0621,
+    "price_usd": 0.1466,
+    "marketing_days": 0.1202,
+    "hype_vs_genre_avg": 0.1099,
+    "genre_avg_delta": 0.0701,
+    "google_trends_peak": 0.0616,
+    "reddit_sentiment_pre": 0.0615,
     "years_ago": 0.0546,
-    "hype_sentiment_gap": 0.049,
-    "press_coverage_score": 0.0458,
-    "dev_track_record": 0.0436,
-    "is_aaa": 0.037,
-    "reddit_mentions_k": 0.0369,
+    "hype_sentiment_gap": 0.0488,
+    "press_coverage_score": 0.0453,
+    "dev_track_record": 0.0434,
+    "is_aaa": 0.0402,
+    "reddit_mentions_k": 0.0368,
     "had_beta": 0.0356,
-    "wishlist_per_day": 0.0342,
-    "like_ratio": 0.0253,
-    "steam_wishlist_k": 0.023,
-    "trailer_views_m": 0.0209,
-    "hype_score": 0.0149,
-    "marketing_intensity": 0.0047,
-    "is_premium": 0.0019
+    "wishlist_per_day": 0.0346,
+    "steam_wishlist_k": 0.0231,
+    "trailer_views_m": 0.0207,
+    "like_ratio": 0.0204,
+    "hype_score": 0.0151,
+    "marketing_intensity": 0.0062,
+    "is_premium": 0.0053
   },
   "confusion_matrix": [
     [
@@ -52,7 +52,7 @@
       41
     ]
   ],
-  "train_auc": 0.8774,
+  "train_auc": 0.8775,
   "real_game_predictions": [
     {
       "name": "Cyberpunk 2077",
@@ -61,7 +61,7 @@
       "review_score_combined": 5.94,
       "delta": 3.86,
       "label": "launch_disaster",
-      "proba_disappointment": 0.9214,
+      "proba_disappointment": 0.9209,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -83,7 +83,7 @@
       "review_score_combined": 4.81,
       "delta": 3.39,
       "label": "launch_disaster",
-      "proba_disappointment": 0.6746,
+      "proba_disappointment": 0.6753,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -94,7 +94,7 @@
       "review_score_combined": 4.99,
       "delta": 2.81,
       "label": "launch_disaster",
-      "proba_disappointment": 0.4523,
+      "proba_disappointment": 0.4546,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -105,7 +105,7 @@
       "review_score_combined": 4.5,
       "delta": 3.0,
       "label": "launch_disaster",
-      "proba_disappointment": 0.8763,
+      "proba_disappointment": 0.8766,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -116,7 +116,7 @@
       "review_score_combined": 7.57,
       "delta": 1.23,
       "label": "disappointment",
-      "proba_disappointment": 0.9337,
+      "proba_disappointment": 0.9338,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -127,7 +127,7 @@
       "review_score_combined": 6.31,
       "delta": 2.19,
       "label": "launch_disaster",
-      "proba_disappointment": 0.8292,
+      "proba_disappointment": 0.8283,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -138,7 +138,7 @@
       "review_score_combined": 3.94,
       "delta": 2.86,
       "label": "launch_disaster",
-      "proba_disappointment": 0.6732,
+      "proba_disappointment": 0.6721,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -149,7 +149,7 @@
       "review_score_combined": 5.94,
       "delta": 0.26,
       "label": "met_expectations",
-      "proba_disappointment": 0.4257,
+      "proba_disappointment": 0.4238,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -160,7 +160,7 @@
       "review_score_combined": 5.29,
       "delta": 1.21,
       "label": "disappointment",
-      "proba_disappointment": 0.3867,
+      "proba_disappointment": 0.3858,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -171,7 +171,7 @@
       "review_score_combined": 4.69,
       "delta": 1.31,
       "label": "disappointment",
-      "proba_disappointment": 0.4953,
+      "proba_disappointment": 0.4936,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -193,7 +193,7 @@
       "review_score_combined": 9.48,
       "delta": -1.38,
       "label": "positive_surprise",
-      "proba_disappointment": 0.3366,
+      "proba_disappointment": 0.3369,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -204,7 +204,7 @@
       "review_score_combined": 9.43,
       "delta": -0.53,
       "label": "met_expectations",
-      "proba_disappointment": 0.7353,
+      "proba_disappointment": 0.7356,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -215,7 +215,7 @@
       "review_score_combined": 9.63,
       "delta": -1.83,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1631,
+      "proba_disappointment": 0.1632,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -237,7 +237,7 @@
       "review_score_combined": 9.39,
       "delta": -2.59,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1767,
+      "proba_disappointment": 0.1766,
       "publisher_tier": "Indie",
       "genre": "Roguelike"
     },
@@ -248,7 +248,7 @@
       "review_score_combined": 8.94,
       "delta": -1.04,
       "label": "positive_surprise",
-      "proba_disappointment": 0.5296,
+      "proba_disappointment": 0.53,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -259,7 +259,7 @@
       "review_score_combined": 9.43,
       "delta": 0.07,
       "label": "met_expectations",
-      "proba_disappointment": 0.6341,
+      "proba_disappointment": 0.6333,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -270,7 +270,7 @@
       "review_score_combined": 9.32,
       "delta": -0.12,
       "label": "met_expectations",
-      "proba_disappointment": 0.5078,
+      "proba_disappointment": 0.5056,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -281,7 +281,7 @@
       "review_score_combined": 8.84,
       "delta": -0.84,
       "label": "positive_surprise",
-      "proba_disappointment": 0.4306,
+      "proba_disappointment": 0.4305,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -292,7 +292,7 @@
       "review_score_combined": 9.03,
       "delta": -1.53,
       "label": "positive_surprise",
-      "proba_disappointment": 0.5297,
+      "proba_disappointment": 0.5281,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -303,7 +303,7 @@
       "review_score_combined": 8.83,
       "delta": -3.73,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0183,
+      "proba_disappointment": 0.0182,
       "publisher_tier": "Indie",
       "genre": "Shooter"
     },
@@ -314,7 +314,7 @@
       "review_score_combined": 9.17,
       "delta": -3.37,
       "label": "positive_surprise",
-      "proba_disappointment": 0.326,
+      "proba_disappointment": 0.327,
       "publisher_tier": "Indie",
       "genre": "Simulation"
     },
@@ -325,7 +325,7 @@
       "review_score_combined": 9.55,
       "delta": -3.05,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1023,
+      "proba_disappointment": 0.1021,
       "publisher_tier": "Indie",
       "genre": "RPG"
     },
@@ -336,7 +336,7 @@
       "review_score_combined": 9.12,
       "delta": -3.62,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0914,
+      "proba_disappointment": 0.0912,
       "publisher_tier": "Indie",
       "genre": "Adventure"
     },
@@ -358,7 +358,7 @@
       "review_score_combined": 8.48,
       "delta": -1.28,
       "label": "positive_surprise",
-      "proba_disappointment": 0.461,
+      "proba_disappointment": 0.4586,
       "publisher_tier": "AA",
       "genre": "Roguelike"
     },
@@ -369,7 +369,7 @@
       "review_score_combined": 9.15,
       "delta": -2.35,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1634,
+      "proba_disappointment": 0.1633,
       "publisher_tier": "AA",
       "genre": "Platformer"
     },
@@ -380,7 +380,7 @@
       "review_score_combined": 7.29,
       "delta": -0.29,
       "label": "met_expectations",
-      "proba_disappointment": 0.0733,
+      "proba_disappointment": 0.0728,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -391,7 +391,7 @@
       "review_score_combined": 8.32,
       "delta": -0.52,
       "label": "met_expectations",
-      "proba_disappointment": 0.3604,
+      "proba_disappointment": 0.3608,
       "publisher_tier": "AA",
       "genre": "Shooter"
     },
@@ -402,7 +402,7 @@
       "review_score_combined": 8.16,
       "delta": -1.66,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1482,
+      "proba_disappointment": 0.1475,
       "publisher_tier": "Indie",
       "genre": "Action"
     },
@@ -413,7 +413,7 @@
       "review_score_combined": 9.06,
       "delta": 0.04,
       "label": "met_expectations",
-      "proba_disappointment": 0.2962,
+      "proba_disappointment": 0.2944,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -424,7 +424,7 @@
       "review_score_combined": 8.78,
       "delta": -1.28,
       "label": "positive_surprise",
-      "proba_disappointment": 0.3922,
+      "proba_disappointment": 0.3945,
       "publisher_tier": "AA",
       "genre": "Horror"
     },
@@ -435,7 +435,7 @@
       "review_score_combined": 9.15,
       "delta": -3.15,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0261,
+      "proba_disappointment": 0.026,
       "publisher_tier": "Indie",
       "genre": "Adventure"
     },
@@ -446,7 +446,7 @@
       "review_score_combined": 8.06,
       "delta": -1.26,
       "label": "positive_surprise",
-      "proba_disappointment": 0.2057,
+      "proba_disappointment": 0.204,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -457,7 +457,7 @@
       "review_score_combined": 8.95,
       "delta": -3.95,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0537,
+      "proba_disappointment": 0.053,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -468,7 +468,7 @@
       "review_score_combined": 5.39,
       "delta": 2.11,
       "label": "launch_disaster",
-      "proba_disappointment": 0.4271,
+      "proba_disappointment": 0.4289,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -479,7 +479,7 @@
       "review_score_combined": 8.5,
       "delta": 0.5,
       "label": "met_expectations",
-      "proba_disappointment": 0.8111,
+      "proba_disappointment": 0.8106,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -512,7 +512,7 @@
       "review_score_combined": 7.97,
       "delta": -0.77,
       "label": "met_expectations",
-      "proba_disappointment": 0.1922,
+      "proba_disappointment": 0.1928,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -523,7 +523,7 @@
       "review_score_combined": 8.01,
       "delta": -1.51,
       "label": "positive_surprise",
-      "proba_disappointment": 0.1941,
+      "proba_disappointment": 0.1953,
       "publisher_tier": "AAA",
       "genre": "Battle"
     },
@@ -534,7 +534,7 @@
       "review_score_combined": 7.04,
       "delta": -0.04,
       "label": "met_expectations",
-      "proba_disappointment": 0.2716,
+      "proba_disappointment": 0.2707,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -545,7 +545,7 @@
       "review_score_combined": 5.97,
       "delta": 1.83,
       "label": "launch_disaster",
-      "proba_disappointment": 0.5735,
+      "proba_disappointment": 0.5745,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -556,7 +556,7 @@
       "review_score_combined": 3.76,
       "delta": 2.74,
       "label": "launch_disaster",
-      "proba_disappointment": 0.3073,
+      "proba_disappointment": 0.3058,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -567,7 +567,7 @@
       "review_score_combined": 9.13,
       "delta": 0.57,
       "label": "met_expectations",
-      "proba_disappointment": 0.5156,
+      "proba_disappointment": 0.5133,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -578,7 +578,7 @@
       "review_score_combined": 7.36,
       "delta": 1.84,
       "label": "launch_disaster",
-      "proba_disappointment": 0.9604,
+      "proba_disappointment": 0.9601,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -589,7 +589,7 @@
       "review_score_combined": 8.43,
       "delta": 0.07,
       "label": "met_expectations",
-      "proba_disappointment": 0.4027,
+      "proba_disappointment": 0.4045,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -600,7 +600,7 @@
       "review_score_combined": 8.86,
       "delta": -1.66,
       "label": "positive_surprise",
-      "proba_disappointment": 0.2735,
+      "proba_disappointment": 0.2721,
       "publisher_tier": "AA",
       "genre": "Action"
     },
@@ -611,7 +611,7 @@
       "review_score_combined": 9.17,
       "delta": -1.37,
       "label": "positive_surprise",
-      "proba_disappointment": 0.2873,
+      "proba_disappointment": 0.2878,
       "publisher_tier": "AAA",
       "genre": "Fighting"
     },
@@ -622,7 +622,7 @@
       "review_score_combined": 8.08,
       "delta": -0.58,
       "label": "met_expectations",
-      "proba_disappointment": 0.2312,
+      "proba_disappointment": 0.2318,
       "publisher_tier": "AAA",
       "genre": "Fighting"
     },
@@ -633,7 +633,7 @@
       "review_score_combined": 9.33,
       "delta": -1.33,
       "label": "positive_surprise",
-      "proba_disappointment": 0.8047,
+      "proba_disappointment": 0.8045,
       "publisher_tier": "AAA",
       "genre": "Horror"
     },
@@ -644,7 +644,7 @@
       "review_score_combined": 8.73,
       "delta": 0.07,
       "label": "met_expectations",
-      "proba_disappointment": 0.356,
+      "proba_disappointment": 0.3551,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -655,7 +655,7 @@
       "review_score_combined": 9.08,
       "delta": -0.58,
       "label": "met_expectations",
-      "proba_disappointment": 0.2091,
+      "proba_disappointment": 0.2089,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -666,7 +666,7 @@
       "review_score_combined": 8.41,
       "delta": -2.61,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0192,
+      "proba_disappointment": 0.0191,
       "publisher_tier": "AA",
       "genre": "Shooter"
     },
@@ -688,7 +688,7 @@
       "review_score_combined": 8.71,
       "delta": -2.71,
       "label": "positive_surprise",
-      "proba_disappointment": 0.0536,
+      "proba_disappointment": 0.0534,
       "publisher_tier": "AA",
       "genre": "Platformer"
     },
@@ -699,7 +699,7 @@
       "review_score_combined": 8.97,
       "delta": -0.97,
       "label": "positive_surprise",
-      "proba_disappointment": 0.2452,
+      "proba_disappointment": 0.2444,
       "publisher_tier": "AAA",
       "genre": "Fighting"
     },
@@ -710,7 +710,7 @@
       "review_score_combined": 8.45,
       "delta": -1.95,
       "label": "positive_surprise",
-      "proba_disappointment": 0.065,
+      "proba_disappointment": 0.0645,
       "publisher_tier": "AA",
       "genre": "RPG"
     },
@@ -721,7 +721,7 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0175,
+      "proba_disappointment": 0.0184,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
@@ -732,7 +732,7 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0927,
+      "proba_disappointment": 0.1013,
       "publisher_tier": "Indie",
       "genre": "Platformer"
     },
@@ -743,18 +743,18 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0103,
+      "proba_disappointment": 0.0109,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
     {
       "name": "Borderlands 4",
       "year": 2025,
-      "hype_score": 8.45,
+      "hype_score": 6.35,
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0484,
+      "proba_disappointment": 0.0495,
       "publisher_tier": "AAA",
       "genre": "Shooter"
     },
@@ -765,7 +765,7 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.1649,
+      "proba_disappointment": 0.162,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -776,7 +776,7 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0239,
+      "proba_disappointment": 0.023,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
@@ -787,40 +787,40 @@
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.235,
+      "proba_disappointment": 0.2214,
       "publisher_tier": "AA",
       "genre": "Adventure"
     },
     {
       "name": "Fable",
       "year": 2025,
-      "hype_score": 6.58,
+      "hype_score": 6.53,
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0306,
+      "proba_disappointment": 0.0264,
       "publisher_tier": "AAA",
       "genre": "RPG"
     },
     {
       "name": "Metroid Prime 4",
       "year": 2025,
-      "hype_score": 7.29,
+      "hype_score": 7.32,
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0521,
+      "proba_disappointment": 0.0525,
       "publisher_tier": "AAA",
       "genre": "Action"
     },
     {
       "name": "Mafia The Old Country",
       "year": 2025,
-      "hype_score": 6.72,
+      "hype_score": 7.23,
       "review_score_combined": 0.0,
       "delta": 0.0,
       "label": "upcoming",
-      "proba_disappointment": 0.0839,
+      "proba_disappointment": 0.1487,
       "publisher_tier": "AA",
       "genre": "Action"
     }
@@ -832,14 +832,14 @@
       "acc": 0.742
     },
     "Random Forest": {
-      "auc": 0.755,
+      "auc": 0.758,
       "f1": 0.499,
-      "acc": 0.689
+      "acc": 0.7
     },
     "Gradient Boosting": {
-      "auc": 0.742,
-      "f1": 0.385,
-      "acc": 0.732
+      "auc": 0.733,
+      "f1": 0.339,
+      "acc": 0.695
     }
   }
 }
